@@ -1,0 +1,5 @@
+GET    /api/movies/:name
+GET    /api/movies/:movieId
+GET    /api/movies/toprating
+GET    /api/movies/popular
+GET    /api/movies
